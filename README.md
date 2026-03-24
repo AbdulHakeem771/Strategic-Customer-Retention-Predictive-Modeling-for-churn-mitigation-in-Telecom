@@ -1,2 +1,2 @@
 # Strategic-Customer-Retention-Predictive-Modeling-for-churn-mitigation-in-Telecom
-This project aims to build a predictive model to identify customers at high risk of churning, enabling the business to take proactive retention measures.  Objectives: - Identify key drivers of customer churn. - Build a robust Logistic Regression model to predict churn probability - Provide actionable business recommendations based on model insights
+This project aims to build a predictive model to identify customers at high risk of churning, enabling the business to take proactive retention measures.  Objectives: - Identify key drivers of customer churn. - Build a robust RandomForest model to predict churn probability - Provide actionable business recommendations based on model insights
